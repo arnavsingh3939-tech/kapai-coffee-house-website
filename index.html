@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapai Coffee House & Bistro | Kanpur</title>
+    <meta name="description" content="Kapai is a modern specialty coffee house & bistro in Pandu Nagar, Kanpur. Serving artisanal brews, hearty bowls, fresh bakes, and relaxed slow moments.">
+    
+    <!-- Google Fonts (Module 4: Typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons CDN for UI icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- Stylesheet (Module 4 & 5: CSS & Responsive Design) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232B231D'/><path d='M30 35 h35 a10 10 0 0 1 10 10 v5 a10 10 0 0 1 -10 10 h-35 v-25 z' fill='none' stroke='%23F9F6F0' stroke-width='6'/><path d='M25 72 h50' stroke='%235A6B5D' stroke-width='6' stroke-linecap='round'/><path d='M38 25 q5 -7 0 -13' stroke='%23C89B7B' stroke-width='3' fill='none'/><path d='M48 25 q5 -7 0 -13' stroke='%23C89B7B' stroke-width='3' fill='none'/></svg>">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar (Module 3: Semantic Header & Nav) -->
+    <header class="site-header" id="header">
+        <nav class="navbar container">
+            <a href="#hero" class="brand-logo" aria-label="Kapai Home">
+                <span class="logo-mark">K</span>
+                <div class="logo-text">
+                    <span class="logo-name">KAPAI</span>
+                    <span class="logo-sub">Coffee House & Bistro</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#specialties" class="nav-link">Specialties</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#ambiance" class="nav-link">Ambiance</a></li>
+                <li><a href="#reservation" class="nav-link">Reserve</a></li>
+                <li><a href="#visit" class="nav-link">Visit Us</a></li>
+            </ul>
+
+            <!-- Header Action Button (Call-to-Action) -->
+            <div class="header-actions">
+                <a href="#reservation" class="btn btn-primary nav-btn">Book a Table</a>
+                <!-- Mobile Hamburger Toggle -->
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                    <i class="bx bx-menu" id="hamburgerIcon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <aside class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <span class="drawer-logo">KAPAI</span>
+            <button class="close-drawer-btn" id="closeDrawerBtn" aria-label="Close menu">
+                <i class="bx bx-x"></i>
+            </button>
+        </div>
+        <ul class="mobile-menu-links">
+            <li><a href="#about" class="mobile-link"><i class="bx bx-book-open"></i> About Our Story</a></li>
+            <li><a href="#specialties" class="mobile-link"><i class="bx bx-star"></i> Specialties</a></li>
+            <li><a href="#menu" class="mobile-link"><i class="bx bx-coffee"></i> Full Menu</a></li>
+            <li><a href="#ambiance" class="mobile-link"><i class="bx bx-images"></i> Cafe Ambiance</a></li>
+            <li><a href="#reservation" class="mobile-link"><i class="bx bx-calendar-check"></i> Reserve a Table</a></li>
+            <li><a href="#visit" class="mobile-link"><i class="bx bx-map-pin"></i> Visit & Contact</a></li>
+        </ul>
+        <div class="drawer-footer">
+            <a href="#reservation" class="btn btn-primary btn-block mobile-link">Reserve a Table</a>
+            <p class="drawer-contact-note">Pandu Nagar, Kanpur &bull; Open 10 AM - 11:30 PM</p>
+        </div>
+    </aside>
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+    <main>
+        <!-- Hero Section (Module 2: Visual Hierarchy & Module 3: Semantic Section) -->
+        <section class="hero-section" id="hero">
+            <div class="hero-backdrop-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="bx bx-coffee-togo"></i>
+                        <span>EST. 2024 &bull; PANDU NAGAR, KANPUR</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Crafted Specialty Coffee & Comfort Dining
+                    </h1>
+                    <p class="hero-description">
+                        Where slow-roasted coffee meets Italian and Asian comfort cuisine. An intimate space in Kanpur designed for meaningful conversations, focused work, and cherished memories.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#menu" class="btn btn-primary btn-lg">Explore Menu</a>
+                        <a href="#reservation" class="btn btn-outline btn-lg">Reserve a Table</a>
+                    </div>
+
+                    <!-- Quick Highlight Cards Strip -->
+                    <div class="hero-perks">
+                        <div class="perk-item">
+                            <i class="bx bx-check-shield"></i>
+                            <div>
+                                <strong>100% Arabica</strong>
+                                <span>Single-origin brews</span>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="bx bx-wifi"></i>
+                            <div>
+                                <strong>High-Speed Wi-Fi</strong>
+                                <span>Work-friendly vibe</span>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="bx bx-time-five"></i>
+                            <div>
+                                <strong>Open Everyday</strong>
+                                <span>10:00 AM – 11:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+                <span>Explore Kapai</span>
+                <i class="bx bx-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About / Our Story Section (Module 2: Product Narrative & Module 3: Content) -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left: Story Text -->
+                    <article class="about-article">
+                        <span class="section-tag">Our Story</span>
+                        <h2 class="section-heading">More Than A Café.<br>Your Neighborhood Haven.</h2>
+                        <p class="lead-text">
+                            Situated near Candy Floss School in Pandu Nagar, Kapai was born out of a simple passion: to bring genuine artisanal coffee culture and comforting flavors to Kanpur.
+                        </p>
+                        <p class="body-text">
+                            Whether you're stopping by for a velvety 18-hour cold brew, indulging in our Belgian chocolate cake, or sharing savory Asian rice bowls with close companions, Kapai offers a serene retreat from the rush of everyday life.
+                        </p>
+
+                        <!-- Amenity Feature List (Module 3: Lists) -->
+                        <ul class="amenities-list">
+                            <li class="amenity-card">
+                                <i class="bx bx-coffee"></i>
+                                <div>
+                                    <h4>Specialty Brews</h4>
+                                    <p>Pour-overs, cold brews, and espresso concoctions.</p>
+                                </div>
+                            </li>
+                            <li class="amenity-card">
+                                <i class="bx bx-dish"></i>
+                                <div>
+                                    <h4>Signature Bowls</h4>
+                                    <p>Flavorful Italian pastas & Asian bowls.</p>
+                                </div>
+                            </li>
+                            <li class="amenity-card">
+                                <i class="bx bx-laptop"></i>
+                                <div>
+                                    <h4>Quiet Work Desks</h4>
+                                    <p>Ergonomic seating with charging outlets.</p>
+                                </div>
+                            </li>
+                            <li class="amenity-card">
+                                <i class="bx bx-car"></i>
+                                <div>
+                                    <h4>Dedicated Parking</h4>
+                                    <p>Hassle-free parking for two & four-wheelers.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Right: Curated Imagery Cards (Module 3: Images & Figure) -->
+                    <div class="about-imagery-showcase">
+                        <figure class="showcase-card showcase-main">
+                            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1200&auto=format&fit=crop" 
+                                 alt="Kapai Coffee House interior cozy seating and warm lighting" loading="lazy">
+                            <figcaption class="card-caption">Warm Scandinavian-inspired interiors</figcaption>
+                        </figure>
+                        <figure class="showcase-card showcase-secondary">
+                            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Barista crafting fresh espresso coffee" loading="lazy">
+                            <div class="badge-floating">Artisan Brewed</div>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialties Section (Module 2: Value Propositions & Module 5: Grid) -->
+        <section class="specialties-section section-padding bg-warm" id="specialties">
+            <div class="container">
+                <header class="section-header text-center">
+                    <span class="section-tag">Crafted With Care</span>
+                    <h2 class="section-heading">Kapai Signature Pillars</h2>
+                    <p class="section-subheading">Every detail on our table is prepared with authentic ingredients and precision.</p>
+                </header>
+
+                <div class="specialties-grid">
+                    <!-- Specialty 1 -->
+                    <div class="specialty-card">
+                        <div class="specialty-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Iced specialty coffee with rich crema" loading="lazy">
+                            <span class="specialty-number">01</span>
+                        </div>
+                        <div class="specialty-body">
+                            <h3>18-Hour Slow Cold Brews</h3>
+                            <p>Ground coffee steeped at cold temperatures for a minimum of 18 hours to extract smooth chocolate and caramel undertones with zero harsh bitterness.</p>
+                            <span class="specialty-pill">Specialty Coffee</span>
+                        </div>
+                    </div>
+
+                    <!-- Specialty 2 -->
+                    <div class="specialty-card">
+                        <div class="specialty-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Fresh Asian noodle and grain bowl" loading="lazy">
+                            <span class="specialty-number">02</span>
+                        </div>
+                        <div class="specialty-body">
+                            <h3>No Sar-Kapai Bowls</h3>
+                            <p>Generous, wholesome bowls inspired by Pan-Asian and Mediterranean street classics—from chili garlic noodle bowls to Thai green curry rice bowls.</p>
+                            <span class="specialty-pill">Comfort Food</span>
+                        </div>
+                    </div>
+
+                    <!-- Specialty 3 -->
+                    <div class="specialty-card">
+                        <div class="specialty-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Decadent blueberry cheesecake slice" loading="lazy">
+                            <span class="specialty-number">03</span>
+                        </div>
+                        <div class="specialty-body">
+                            <h3>Artisanal Bakes & Desserts</h3>
+                            <p>Silky New York-style blueberry cheesecakes and rich Belgian dark chocolate fudge cakes baked fresh daily to sweeten your afternoons.</p>
+                            <span class="specialty-pill">Fresh Bakes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Menu Section (Module 3: Semantic Content & Module 6/7: JS Filter & DOM Manipulation) -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+                <header class="section-header text-center">
+                    <span class="section-tag">Explore Flavors</span>
+                    <h2 class="section-heading">Curated Menu Highlights</h2>
+                    <p class="section-subheading">Choose a category or search your favorite beverage and dish.</p>
+                </header>
+
+                <!-- Menu Controls (Tabs + Live Search Input) -->
+                <div class="menu-controls">
+                    <div class="menu-filter-tabs" id="menuTabs" role="tablist">
+                        <button class="menu-tab-btn active" data-category="all" role="tab" aria-selected="true">All Items</button>
+                        <button class="menu-tab-btn" data-category="coffee" role="tab" aria-selected="false">Coffee & Cold Brews</button>
+                        <button class="menu-tab-btn" data-category="mains" role="tab" aria-selected="false">Bowls & Mains</button>
+                        <button class="menu-tab-btn" data-category="desserts" role="tab" aria-selected="false">Desserts & Bakes</button>
+                    </div>
+
+                    <!-- Live Menu Search Input (Module 3: Forms & Module 7: Event Listener) -->
+                    <div class="menu-search-box">
+                        <i class="bx bx-search search-icon"></i>
+                        <input type="text" id="menuSearchInput" placeholder="Search coffee, bowl, cheesecake..." aria-label="Search menu items">
+                        <button id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" style="display: none;">
+                            <i class="bx bx-x"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Menu Grid Display (Items manipulated via JavaScript) -->
+                <div class="menu-items-grid" id="menuGrid">
+                    <!-- Javascript populates / filters this grid smoothly -->
+                </div>
+
+                <!-- Empty Search Fallback State -->
+                <div class="menu-empty-state" id="menuEmptyState" style="display: none;">
+                    <i class="bx bx-search-alt"></i>
+                    <h3>No matching dishes found</h3>
+                    <p>Try searching for "Latte", "Curry", "Rice", or reset the category filters.</p>
+                    <button class="btn btn-outline" id="resetMenuBtn">Reset Menu</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ambiance & Photo Gallery Section (Module 5: CSS Grid) -->
+        <section class="gallery-section section-padding bg-warm" id="ambiance">
+            <div class="container">
+                <header class="section-header text-center">
+                    <span class="section-tag">Visual Walkthrough</span>
+                    <h2 class="section-heading">The Kapai Atmosphere</h2>
+                    <p class="section-subheading">Sunlit corners, artisanal coffee aromas, and modern bistro aesthetics.</p>
+                </header>
+
+                <div class="gallery-bento-grid">
+                    <div class="bento-tile bento-large">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Spacious contemporary cafe dining hall with comfortable booths" loading="lazy">
+                        <div class="bento-overlay">
+                            <h4>Intimate Dining Hall</h4>
+                            <p>Warm ambient lighting and serene acoustics</p>
+                        </div>
+                    </div>
+                    <div class="bento-tile">
+                        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=800&auto=format&fit=crop" 
+                             alt="Barista brewing bar counter with polished espresso machine" loading="lazy">
+                        <div class="bento-overlay">
+                            <h4>The Brew Bar</h4>
+                            <p>Watch your coffee prepared fresh to order</p>
+                        </div>
+                    </div>
+                    <div class="bento-tile">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800&auto=format&fit=crop" 
+                             alt="Dark Belgian chocolate cake with rich glossy ganache" loading="lazy">
+                        <div class="bento-overlay">
+                            <h4>Decadent Desserts</h4>
+                            <p>Freshly baked Belgian chocolate & cheesecakes</p>
+                        </div>
+                    </div>
+                    <div class="bento-tile bento-wide">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Nighttime facade and illuminated outdoor seating of Kapai bistro" loading="lazy">
+                        <div class="bento-overlay">
+                            <h4>Evenings at Kapai</h4>
+                            <p>The perfect vibe for dinner dates and late conversations</p>
+                        </div>
+                    </div>
+                    <div class="bento-tile">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" 
+                             alt="Cup of hot artisanal latte with detailed foam rosette art" loading="lazy">
+                        <div class="bento-overlay">
+                            <h4>Latte Artistry</h4>
+                            <p>Crafted by our passionate baristas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Reservation Section (Module 3: HTML Forms & Module 7: DOM Handling) -->
+        <section class="reservation-section section-padding" id="reservation">
+            <div class="container">
+                <div class="reservation-card-wrapper">
+                    <!-- Left: Reservation Context -->
+                    <div class="reservation-info-pane">
+                        <span class="section-tag light-tag">Plan Your Visit</span>
+                        <h2>Reserve Your Table</h2>
+                        <p>Enjoy guaranteed seating for business coffee meetups, casual lunches, or evening gatherings.</p>
+                        
+                        <div class="reservation-perks-list">
+                            <div class="res-perk">
+                                <i class="bx bx-check-circle"></i>
+                                <span>Instant confirmation on your phone</span>
+                            </div>
+                            <div class="res-perk">
+                                <i class="bx bx-check-circle"></i>
+                                <span>No reservation fee or deposit required</span>
+                            </div>
+                            <div class="res-perk">
+                                <i class="bx bx-check-circle"></i>
+                                <span>Seating held for 15 minutes past booking time</span>
+                            </div>
+                        </div>
+
+                        <div class="direct-booking-alt">
+                            <p>Prefer online delivery or app booking?</p>
+                            <a href="https://swiggy.onelink.me/BVRZ?af_dp=swiggydiners%3A%2F%2Fdetails%2F1067069%3Fsource%3Dsharing" 
+                               target="_blank" rel="noopener noreferrer" class="btn btn-secondary-light">
+                                <i class="bx bx-food-menu"></i> Book via Swiggy Diners
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: HTML Form (Module 3: Forms, Inputs, Buttons & Module 7: Event Listeners) -->
+                    <div class="reservation-form-pane">
+                        <form id="reservationForm" class="reservation-form" novalidate>
+                            <h3 class="form-title">Booking Details</h3>
+                            
+                            <!-- Form Inputs Row 1: Name & Phone -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="guestName">Full Name *</label>
+                                    <input type="text" id="guestName" name="guestName" placeholder="e.g. Arnav Singh" required>
+                                    <span class="field-error" id="nameError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="guestPhone">Phone Number *</label>
+                                    <input type="tel" id="guestPhone" name="guestPhone" placeholder="e.g. 98765 43210" required>
+                                    <span class="field-error" id="phoneError"></span>
+                                </div>
+                            </div>
+
+                            <!-- Form Inputs Row 2: Date & Time -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookingDate">Date *</label>
+                                    <input type="date" id="bookingDate" name="bookingDate" required>
+                                    <span class="field-error" id="dateError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingTime">Preferred Time *</label>
+                                    <select id="bookingTime" name="bookingTime" required>
+                                        <option value="" disabled selected>Select Time Slot</option>
+                                        <option value="11:00 AM">11:00 AM (Morning Brew)</option>
+                                        <option value="1:00 PM">1:00 PM (Lunch Hour)</option>
+                                        <option value="3:30 PM">3:30 PM (Afternoon Coffee)</option>
+                                        <option value="5:30 PM">5:30 PM (Sunset Snacks)</option>
+                                        <option value="7:30 PM">7:30 PM (Dinner Rush)</option>
+                                        <option value="9:30 PM">9:30 PM (Late Bistro)</option>
+                                    </select>
+                                    <span class="field-error" id="timeError"></span>
+                                </div>
+                            </div>
+
+                            <!-- Form Inputs Row 3: Party Size & Seating -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="guestCount">Number of Guests *</label>
+                                    <select id="guestCount" name="guestCount" required>
+                                        <option value="1-2 Guests">1 - 2 Guests (Table)</option>
+                                        <option value="3-4 Guests" selected>3 - 4 Guests (Booth)</option>
+                                        <option value="5-8 Guests">5 - 8 Guests (Family Table)</option>
+                                        <option value="9+ Guests">9+ Large Party</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="seatingPref">Seating Preference</label>
+                                    <select id="seatingPref" name="seatingPref">
+                                        <option value="Cozy Corner">Cozy Corner (Quiet)</option>
+                                        <option value="Near Window">Window View (Natural Light)</option>
+                                        <option value="Work Friendly">Work Desk (Near Sockets)</option>
+                                        <option value="Main Bistro">Main Bistro Area</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Special Notes -->
+                            <div class="form-group">
+                                <label for="specialNotes">Special Requests (Optional)</label>
+                                <textarea id="specialNotes" name="specialNotes" rows="2" placeholder="Birthday celebration, high chair, dietary requests..."></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-block submit-btn" id="submitResBtn">
+                                <span>Confirm Reservation</span>
+                                <i class="bx bx-right-arrow-alt"></i>
+                            </button>
+                        </form>
+
+                        <!-- Dynamic Success Message Banner (Displayed via DOM Manipulation) -->
+                        <div class="form-success-banner" id="formSuccessBanner" style="display: none;">
+                            <div class="success-icon">
+                                <i class="bx bx-check-circle"></i>
+                            </div>
+                            <h3>Table Reserved Successfully!</h3>
+                            <p id="successSummaryText">Thank you! Your table reservation is confirmed.</p>
+                            <div class="success-actions">
+                                <button type="button" class="btn btn-outline" id="newReservationBtn">Book Another Table</button>
+                                <a href="https://maps.app.goo.gl/yfuushBZmwpktUKF8" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                    <i class="bx bx-map"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visit & Contact Details Section (Module 3: Semantic Info & Links) -->
+        <section class="visit-section section-padding bg-dark" id="visit">
+            <div class="container">
+                <header class="section-header text-center">
+                    <span class="section-tag light-tag">Find Us</span>
+                    <h2 class="section-heading text-light">Visit Our Coffee House</h2>
+                    <p class="section-subheading text-muted-light">We are located in the heart of Pandu Nagar, Kanpur.</p>
+                </header>
+
+                <div class="contact-grid">
+                    <!-- Address Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <i class="bx bx-map"></i>
+                        </div>
+                        <h3>Our Location</h3>
+                        <address>
+                            117/H-1/62A, near Candy Floss School,<br>
+                            Model Town, Pandu Nagar,<br>
+                            Kanpur, Uttar Pradesh 208005
+                        </address>
+                        <a href="https://maps.app.goo.gl/yfuushBZmwpktUKF8" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            Open in Google Maps <i class="bx bx-right-arrow-alt"></i>
+                        </a>
+                    </div>
+
+                    <!-- Hours Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <i class="bx bx-time-five"></i>
+                        </div>
+                        <h3>Opening Hours</h3>
+                        <p class="hours-highlight">Monday – Sunday</p>
+                        <p class="hours-time">10:00 AM – 11:30 PM</p>
+                        <span class="open-status-badge"><i class="bx bxs-circle"></i> Open Today</span>
+                    </div>
+
+                    <!-- Phone & Social Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <i class="bx bx-phone-call"></i>
+                        </div>
+                        <h3>Direct Contact</h3>
+                        <div class="phone-numbers">
+                            <a href="tel:+918840143974" class="phone-link">+91 88401 43974</a>
+                            <a href="tel:+919519932100" class="phone-link">+91 95199 32100</a>
+                        </div>
+                        <div class="social-links-bar">
+                            <a href="https://www.instagram.com/kapaiindia?igsh=MWJ3NXJrM3FlYng2MA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="bx bxl-instagram"></i>
+                            </a>
+                            <a href="https://maps.app.goo.gl/yfuushBZmwpktUKF8" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                                <i class="bx bxs-map"></i>
+                            </a>
+                            <a href="https://swiggy.onelink.me/BVRZ?af_dp=swiggydiners%3A%2F%2Fdetails%2F1067069%3Fsource%3Dsharing" target="_blank" rel="noopener noreferrer" aria-label="Swiggy Diners">
+                                <i class="bx bx-food-tag"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Semantic Footer (Module 3: HTML Footer & Copyright) -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>KAPAI</h3>
+                    <p class="tagline">Coffee House & Bistro &bull; Kanpur</p>
+                    <p class="brand-desc">Serving specialty single-origin coffees, wholesome bowls, and hand-crafted bakes with warmth since 2024.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Navigation</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#specialties">Specialties</a></li>
+                        <li><a href="#menu">Menu Highlights</a></li>
+                        <li><a href="#ambiance">Photo Gallery</a></li>
+                        <li><a href="#reservation">Book a Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#visit">Location & Directions</a></li>
+                        <li><a href="tel:+918840143974">Call +91 88401 43974</a></li>
+                        <li><a href="https://www.instagram.com/kapaiindia" target="_blank" rel="noopener noreferrer">Instagram (@kapaiindia)</a></li>
+                        <li><a href="https://swiggy.onelink.me/BVRZ?af_dp=swiggydiners%3A%2F%2Fdetails%2F1067069%3Fsource%3Dsharing" target="_blank" rel="noopener noreferrer">Swiggy Diners</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 Kapai India. All rights reserved.</p>
+                <p class="footer-subtext">Designed &amp; Developed with Semantic HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Floating Button (Module 7: DOM Events) -->
+    <button class="back-to-top-btn" id="backToTopBtn" aria-label="Back to top">
+        <i class="bx bx-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript File (Module 6 & 7: JavaScript & DOM Manipulation) -->
+    <script src="script.js"></script>
+</body>
+</html>
